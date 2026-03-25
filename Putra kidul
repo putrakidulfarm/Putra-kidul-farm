@@ -1,0 +1,99 @@
+# Putra-kidul-farm<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Putra Kidul Farm</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+header {
+    background: url('https://images.unsplash.com/photo-1601758123927-196c7f0b5a52') center/cover;
+    padding: 80px 20px;
+    text-align: center;
+}
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+.card {
+    background: #222;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 250px;
+}
+button {
+    background: gold;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+footer {
+    background: #000;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PUTRA KIDUL FARM</h1>
+    <p>Peternakan Ayam Bangkok Berkualitas</p>
+    <a href="https://wa.me/6285691351562">
+        <button>Pesan Sekarang via WhatsApp</button>
+    </a>
+</header>
+
+<section>
+    <h2>Tentang Kami</h2>
+    <p>Peternakan ayam Bangkok unggulan dengan kualitas terbaik, sehat, kuat, dan siap jual.</p>
+</section>
+
+<section>
+    <h2>Produk Kami</h2>
+
+    <div class="card">
+        <h3>Bibit DOC</h3>
+        <p>Usia 1-2 bulan</p>
+    </div>
+
+    <div class="card">
+        <h3>Ayam Muda</h3>
+        <p>Siap latih & adu</p>
+    </div>
+
+    <div class="card">
+        <h3>Indukan</h3>
+        <p>Keturunan juara</p>
+    </div>
+
+</section>
+
+<section>
+    <h2>Keunggulan</h2>
+    <p>✔ Bibit unggulan<br>
+       ✔ Harga bersaing<br>
+       ✔ Bisa partai besar & kecil<br>
+       ✔ Pelayanan cepat</p>
+</section>
+
+<footer>
+    <p>📍 Jetis, Canduk, Lumbir - Banyumas</p>
+    <p>📞 085691351562</p>
+</footer>
+
+</body>
+</html>
